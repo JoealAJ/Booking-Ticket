@@ -8,6 +8,7 @@ import CartPage from "./components/CartPage";
 function App() {
   return (
     <>
+    <h1>hlooo</h1>
       <Routes>
         <Route path="/" element={<Card />} />
         <Route path="/details/:id" element={<Details />} />
